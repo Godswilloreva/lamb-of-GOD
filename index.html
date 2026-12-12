@@ -1,0 +1,1612 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamb of God Luxury Hairs &amp; Salon | Crowned in Grace</title>
+
+    <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Montserrat (Refined Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Internal CSS Styling -->
+    <style>
+        /* ==========================================================================
+           1. CSS VARIABLES & LUXURY DESIGN TOKENS
+           ========================================================================== */
+        :root {
+            --bg-obsidian: #0b0b0b;
+            --bg-charcoal: #161616;
+            --bg-card: #121212;
+            --gold-metallic: #d4af37;
+            --gold-light: #f3e5ab;
+            --gold-dark: #9e7e1b;
+            --text-ivory: #faf8f5;
+            --text-muted: #b8b2a6;
+            --border-gold: rgba(212, 175, 55, 0.25);
+            --border-gold-strong: rgba(212, 175, 55, 0.65);
+            --shadow-luxury: 0 20px 45px rgba(0, 0, 0, 0.75);
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            --font-serif: 'Cormorant Garamond', Georgia, serif;
+            --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        /* ==========================================================================
+           2. RESET & BASE TYPOGRAPHY
+           ========================================================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background-color: var(--bg-obsidian);
+            color: var(--text-ivory);
+            font-family: var(--font-sans);
+            font-weight: 300;
+            line-height: 1.75;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4, .serif-text {
+            font-family: var(--font-serif);
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-smooth);
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-obsidian);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold-dark);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--gold-metallic);
+        }
+
+        /* ==========================================================================
+           3. REUSABLE LAYOUT & LUXURY COMPONENTS
+           ========================================================================== */
+        .container {
+            width: 90%;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .section-padding {
+            padding: 110px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 65px auto;
+        }
+
+        .section-eyebrow {
+            display: inline-block;
+            font-family: var(--font-sans);
+            font-size: 0.78rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.28em;
+            color: var(--gold-metallic);
+            margin-bottom: 14px;
+        }
+
+        .section-title {
+            font-size: clamp(2.3rem, 4.5vw, 3.5rem);
+            color: var(--text-ivory);
+            margin-bottom: 18px;
+        }
+
+        .gold-divider {
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold-metallic), transparent);
+            margin: 0 auto 22px auto;
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            font-weight: 300;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 34px;
+            font-family: var(--font-sans);
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            border: 1px solid transparent;
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, var(--gold-metallic) 0%, #b89224 100%);
+            color: var(--bg-obsidian);
+            font-weight: 600;
+            box-shadow: 0 8px 25px rgba(212, 175, 55, 0.25);
+        }
+
+        .btn-gold:hover {
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-metallic) 100%);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-outline {
+            background: rgba(11, 11, 11, 0.55);
+            color: var(--gold-light);
+            border: 1px solid var(--gold-metallic);
+            backdrop-filter: blur(6px);
+        }
+
+        .btn-outline:hover {
+            background: var(--gold-metallic);
+            color: var(--bg-obsidian);
+            transform: translateY(-3px);
+        }
+
+        /* ==========================================================================
+           4. STICKY LUXURY NAVIGATION BAR
+           ========================================================================== */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(11, 11, 11, 0.92);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border-gold);
+            padding: 18px 0;
+            transition: var(--transition-smooth);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .brand-main {
+            font-family: var(--font-serif);
+            font-size: 1.75rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            color: var(--gold-metallic);
+            line-height: 1;
+            text-transform: uppercase;
+        }
+
+        .brand-sub {
+            font-family: var(--font-sans);
+            font-size: 0.62rem;
+            font-weight: 500;
+            letter-spacing: 0.34em;
+            color: var(--gold-light);
+            margin-top: 5px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            list-style: none;
+            gap: 34px;
+        }
+
+        .nav-links a {
+            font-size: 0.8rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: var(--text-ivory);
+            position: relative;
+            padding: 6px 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--gold-metallic);
+            transition: width 0.35s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold-light);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile Menu Toggle */
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: 1px solid var(--border-gold);
+            color: var(--gold-metallic);
+            padding: 10px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+
+        /* ==========================================================================
+           5. HERO SECTION
+           ========================================================================== */
+        .hero {
+            position: relative;
+            min-height: 92vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-color: var(--bg-obsidian);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            filter: brightness(0.45) contrast(1.08);
+            transform: scale(1.03);
+            transition: transform 8s ease-out;
+        }
+
+        .hero:hover .hero-bg {
+            transform: scale(1.07);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(11, 11, 11, 0.35) 0%, rgba(11, 11, 11, 0.92) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 880px;
+            padding: 40px 20px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 8px 22px;
+            border: 1px solid var(--border-gold-strong);
+            border-radius: 50px;
+            background: rgba(22, 22, 22, 0.7);
+            color: var(--gold-light);
+            font-size: 0.72rem;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            margin-bottom: 26px;
+        }
+
+        .hero-title {
+            font-size: clamp(2.8rem, 6.2vw, 5.2rem);
+            font-weight: 600;
+            color: var(--text-ivory);
+            margin-bottom: 22px;
+            text-shadow: 0 6px 30px rgba(0, 0, 0, 0.85);
+        }
+
+        .hero-title span {
+            color: var(--gold-metallic);
+            font-style: italic;
+        }
+
+        .hero-subtext {
+            font-size: clamp(1rem, 1.5vw, 1.15rem);
+            color: var(--text-ivory);
+            opacity: 0.9;
+            max-width: 660px;
+            margin: 0 auto 40px auto;
+            font-weight: 300;
+        }
+
+        .hero-actions {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* ==========================================================================
+           6. BEAUTIFUL HAIR COLLECTION (FEATURED GALLERY)
+           ========================================================================== */
+        .collection-section {
+            background-color: var(--bg-obsidian);
+            border-top: 1px solid var(--border-gold);
+        }
+
+        .hair-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 34px;
+        }
+
+        .hair-card {
+            background-color: var(--bg-charcoal);
+            border: 1px solid var(--border-gold);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow-luxury);
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hair-card:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold-metallic);
+            box-shadow: 0 25px 50px rgba(212, 175, 55, 0.14);
+        }
+
+        .hair-img-wrapper {
+            position: relative;
+            height: 360px;
+            overflow: hidden;
+            background: linear-gradient(145deg, #1d1a14, #0b0b0b);
+        }
+
+        .hair-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            transition: transform 0.7s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .hair-card:hover .hair-img-wrapper img {
+            transform: scale(1.09);
+        }
+
+        .hair-tag {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: rgba(11, 11, 11, 0.85);
+            border: 1px solid var(--gold-metallic);
+            color: var(--gold-light);
+            font-size: 0.68rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            padding: 6px 14px;
+            border-radius: 4px;
+            backdrop-filter: blur(4px);
+        }
+
+        .hair-body {
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .hair-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.75rem;
+            color: var(--gold-metallic);
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            margin-bottom: 10px;
+        }
+
+        .hair-title {
+            font-size: 1.55rem;
+            color: var(--text-ivory);
+            margin-bottom: 12px;
+        }
+
+        .hair-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            flex-grow: 1;
+        }
+
+        .hair-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 18px;
+            border-top: 1px solid rgba(212, 175, 55, 0.15);
+        }
+
+        .hair-price {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--gold-light);
+        }
+
+        .hair-price span {
+            font-family: var(--font-sans);
+            font-size: 0.72rem;
+            font-weight: 300;
+            color: var(--text-muted);
+        }
+
+        .btn-card {
+            padding: 10px 20px;
+            font-size: 0.72rem;
+            letter-spacing: 0.15em;
+            border-radius: 5px;
+        }
+
+        /* ==========================================================================
+           7. ABOUT US SECTION (SPLIT-COLUMN EDITORIAL)
+           ========================================================================== */
+        .about-section {
+            background-color: var(--bg-charcoal);
+            border-top: 1px solid var(--border-gold);
+            border-bottom: 1px solid var(--border-gold);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .about-visual {
+            position: relative;
+            border-radius: 14px;
+            padding: 16px;
+            border: 1px solid var(--border-gold-strong);
+            background: var(--bg-obsidian);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .about-visual img {
+            width: 100%;
+            height: 540px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .about-caption {
+            position: absolute;
+            bottom: 34px;
+            right: -18px;
+            background: var(--bg-obsidian);
+            border: 1px solid var(--gold-metallic);
+            padding: 18px 26px;
+            border-radius: 8px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.85);
+        }
+
+        .about-caption strong {
+            display: block;
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            color: var(--gold-metallic);
+        }
+
+        .about-caption span {
+            font-size: 0.75rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-ivory);
+        }
+
+        .about-content .section-eyebrow {
+            margin-bottom: 10px;
+        }
+
+        .about-content h2 {
+            font-size: clamp(2.2rem, 4vw, 3.2rem);
+            margin-bottom: 22px;
+        }
+
+        .about-content p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            font-size: 0.98rem;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 34px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border-gold);
+        }
+
+        .highlight-box {
+            background: var(--bg-obsidian);
+            border: 1px solid var(--border-gold);
+            border-radius: 8px;
+            padding: 20px 16px;
+            text-align: center;
+            transition: var(--transition-smooth);
+        }
+
+        .highlight-box:hover {
+            border-color: var(--gold-metallic);
+            transform: translateY(-4px);
+        }
+
+        .highlight-icon {
+            font-size: 1.4rem;
+            color: var(--gold-metallic);
+            margin-bottom: 8px;
+        }
+
+        .highlight-box h4 {
+            font-size: 1.15rem;
+            color: var(--gold-light);
+            margin-bottom: 6px;
+        }
+
+        .highlight-box p {
+            font-size: 0.78rem;
+            margin-bottom: 0;
+            line-height: 1.5;
+        }
+
+        /* ==========================================================================
+           8. SALON SERVICES MENU
+           ========================================================================== */
+        .services-section {
+            background-color: var(--bg-obsidian);
+        }
+
+        .services-container {
+            max-width: 980px;
+            margin: 0 auto;
+            background: var(--bg-charcoal);
+            border: 1px solid var(--border-gold-strong);
+            border-radius: 14px;
+            padding: 55px 60px;
+            box-shadow: var(--shadow-luxury);
+            position: relative;
+        }
+
+        .service-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 24px;
+            padding: 28px 0;
+            border-bottom: 1px dashed rgba(212, 175, 55, 0.28);
+            transition: var(--transition-smooth);
+        }
+
+        .service-item:first-child {
+            padding-top: 0;
+        }
+
+        .service-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .service-item:hover {
+            padding-left: 10px;
+        }
+
+        .service-info h3 {
+            font-size: 1.65rem;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+
+        .service-info p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            max-width: 640px;
+        }
+
+        .service-price-box {
+            text-align: right;
+            min-width: 130px;
+        }
+
+        .service-price {
+            font-family: var(--font-serif);
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--gold-metallic);
+            display: block;
+        }
+
+        .service-duration {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           9. CONTACT US & APPOINTMENT SECTION
+           ========================================================================== */
+        .contact-section {
+            background-color: var(--bg-charcoal);
+            border-top: 1px solid var(--border-gold);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.25fr;
+            gap: 50px;
+            align-items: stretch;
+        }
+
+        .contact-info-card {
+            background: var(--bg-obsidian);
+            border: 1px solid var(--border-gold);
+            border-radius: 14px;
+            padding: 45px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .contact-info-card h3 {
+            font-size: 2.1rem;
+            color: var(--gold-light);
+            margin-bottom: 14px;
+        }
+
+        .contact-info-card > p {
+            color: var(--text-muted);
+            font-size: 0.94rem;
+            margin-bottom: 32px;
+        }
+
+        .info-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .info-badge {
+            width: 44px;
+            height: 44px;
+            min-width: 44px;
+            border-radius: 8px;
+            border: 1px solid var(--gold-metallic);
+            background: rgba(212, 175, 55, 0.08);
+            color: var(--gold-metallic);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+
+        .info-text strong {
+            display: block;
+            font-family: var(--font-sans);
+            font-size: 0.76rem;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: var(--gold-metallic);
+            margin-bottom: 4px;
+        }
+
+        .info-text span {
+            font-size: 0.94rem;
+            color: var(--text-ivory);
+        }
+
+        /* Booking Form */
+        .booking-card {
+            background: var(--bg-obsidian);
+            border: 1px solid var(--border-gold-strong);
+            border-radius: 14px;
+            padding: 45px 42px;
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .booking-card h3 {
+            font-size: 2.1rem;
+            color: var(--text-ivory);
+            margin-bottom: 8px;
+        }
+
+        .booking-card > p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 28px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 16px;
+            background: var(--bg-charcoal);
+            border: 1px solid var(--border-gold);
+            border-radius: 6px;
+            color: var(--text-ivory);
+            font-family: var(--font-sans);
+            font-size: 0.92rem;
+            transition: var(--transition-smooth);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--gold-metallic);
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 115px;
+        }
+
+        /* Custom Confirmation Banner (Replaces alert) */
+        .form-feedback {
+            display: none;
+            margin-top: 20px;
+            padding: 18px 20px;
+            border-radius: 8px;
+            border: 1px solid var(--gold-metallic);
+            background: rgba(212, 175, 55, 0.12);
+            color: var(--gold-light);
+            font-size: 0.92rem;
+            line-height: 1.6;
+        }
+
+        /* ==========================================================================
+           10. LUXURY FOOTER
+           ========================================================================== */
+        .footer {
+            background-color: #070707;
+            border-top: 1px solid var(--border-gold);
+            padding: 75px 0 35px 0;
+            text-align: center;
+        }
+
+        .footer-crest {
+            width: 74px;
+            height: 74px;
+            margin: 0 auto 20px auto;
+            border: 1px solid var(--gold-metallic);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-serif);
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--gold-metallic);
+            letter-spacing: 0.08em;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.14) 0%, transparent 75%);
+        }
+
+        .footer-brand {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            color: var(--gold-metallic);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .footer-tagline {
+            font-size: 0.78rem;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 34px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 28px;
+            list-style: none;
+            margin-bottom: 30px;
+        }
+
+        .footer-links a {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: var(--text-ivory);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold-metallic);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .social-pill {
+            padding: 9px 18px;
+            border: 1px solid var(--border-gold);
+            border-radius: 50px;
+            font-size: 0.75rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--gold-light);
+        }
+
+        .social-pill:hover {
+            background: var(--gold-metallic);
+            color: var(--bg-obsidian);
+            border-color: var(--gold-metallic);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(212, 175, 55, 0.15);
+            padding-top: 26px;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* ==========================================================================
+           11. RESPONSIVE MEDIA QUERIES
+           ========================================================================== */
+        @media (max-width: 1024px) {
+            .hair-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+            .about-caption {
+                right: 16px;
+                bottom: 24px;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section-padding {
+                padding: 75px 0;
+            }
+            .mobile-toggle {
+                display: block;
+            }
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(11, 11, 11, 0.98);
+                border-bottom: 1px solid var(--gold-metallic);
+                flex-direction: column;
+                padding: 24px 0;
+                gap: 18px;
+            }
+            .nav-links.active {
+                display: flex;
+            }
+            .hair-grid {
+                grid-template-columns: 1fr;
+            }
+            .highlights-grid {
+                grid-template-columns: 1fr;
+            }
+            .services-container {
+                padding: 34px 24px;
+            }
+            .service-item {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .service-price-box {
+                text-align: left;
+            }
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+            .contact-info-card,
+            .booking-card {
+                padding: 32px 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ======================================================================
+         1. STICKY NAVIGATION BAR
+         ====================================================================== -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="brand-logo" aria-label="Lamb of God Luxury Hairs and Salon Home">
+                <span class="brand-main">Lamb of God</span>
+                <span class="brand-sub">Luxury Hairs &amp; Salon</span>
+            </a>
+
+            <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">&#9776;</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Hair Collection</a></li>
+                <li><a href="#services">Salon Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ======================================================================
+         2. HERO SECTION
+         ====================================================================== -->
+    <section id="home" class="hero">
+        <img 
+            src="C.WEBP" 
+            alt="Luxury flowing hair editorial portrait" 
+            class="hero-bg"
+            onerror="this.style.display='none'"
+        >
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="hero-badge">100% Raw Virgin Human Hair &amp; Bespoke Salon</span>
+            <h1 class="hero-title">Crowned in <span>Grace</span> &amp; Pure Luxury</h1>
+            <p class="hero-subtext">
+                Experience divine elegance with ethically sourced, single-donor virgin hair extensions, custom HD lace units, and private royal salon artistry tailored exclusively for you.
+            </p>
+            <div class="hero-actions">
+                <a href="#collection" class="btn btn-gold">Explore Collection</a>
+                <a href="#contact" class="btn btn-outline">Book Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         3. BEAUTIFUL HAIR COLLECTION (FEATURED GALLERY)
+         ====================================================================== -->
+    <section id="collection" class="collection-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">The Royal Vault</span>
+                <h2 class="section-title">Signature Luxury Hair Collection</h2>
+                <div class="gold-divider"></div>
+                <p class="section-subtitle">
+                    Every bundle and custom lace unit is hand-selected for unmatched luster, cuticle alignment, and long-lasting fullness from root to tip.
+                </p>
+            </div>
+
+            <div class="hair-grid">
+
+
+
+                <!-- Card 1: Burmese Curly Luxury Bundles -->
+                <article class="hair-card">
+                    <div class="hair-img-wrapper">
+                        <span class="hair-tag">Bestseller</span>
+                        <img 
+                            src="A.WEBP" 
+                            alt="Burmese Curly Luxury Bundles"
+                            onerror="this.src='https://placehold.co/600x750/161616/d4af37?text=Burmese+Curly'"
+                        >
+                    </div>
+                    <div class="hair-body">
+                        <div class="hair-meta">
+                            <span>Raw Burmese</span>
+                            <span>14" – 30"</span>
+                        </div>
+                        <h3 class="hair-title">Burmese Curly Luxury Bundles</h3>
+                        <p class="hair-desc">
+                            Voluminous, defined spiral curls with soft natural bounce. Double-wefted for minimal shedding and effortless wash-and-go glamour.
+                        </p>
+                        <div class="hair-footer">
+                            <div class="hair-price">$240 <span>/ bundle</span></div>
+                            <a href="#contact" class="btn btn-outline btn-card" onclick="selectInquiry('Burmese Curly Luxury Bundles')">Inquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+
+
+
+
+
+
+
+
+
+
+                 <article class="hair-card">
+                    <div class="hair-img-wrapper">
+                        <span class="hair-tag">Bestseller</span>
+                        <img 
+                            src="I.jpg" 
+                            alt="Super silk conditioner "
+                            onerror="this.src='https://placehold.co/600x750/161616/d4af37?text=Burmese+Curly'"
+                        >
+                    </div>
+                    <div class="hair-body">
+                        <div class="hair-meta">
+                            <span>Raw Burmese</span>
+                            <span>14" – 30"</span>
+                        </div>
+                        <h3 class="hair-title">Super silk conditioner</h3>
+                        <p class="hair-desc">
+                            Voluminous, defined spiral curls with soft natural bounce. Double-wefted for minimal shedding and effortless wash-and-go glamour.
+                        </p>
+                        <div class="hair-footer">
+                            <div class="hair-price">$240 <span>/ bundle</span></div>
+                            <a href="#contact" class="btn btn-outline btn-card" onclick="selectInquiry('Burmese Curly Luxury Bundles')">Inquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="hair-card">
+                    <div class="hair-img-wrapper">
+                        <span class="hair-tag">Bestseller</span>
+                        <img 
+                            src="M.webp" 
+                            alt="Burmese Curly Luxury Bundles"
+                            onerror="this.src='https://placehold.co/600x750/161616/d4af37?text=Burmese+Curly'"
+                        >
+                    </div>
+                    <div class="hair-body">
+                        <div class="hair-meta">
+                            <span>Raw Burmese</span>
+                            <span>14" – 30"</span>
+                        </div>
+                        <h3 class="hair-title">Burmese Curly Luxury Bundles</h3>
+                        <p class="hair-desc">
+                            Voluminous, defined spiral curls with soft natural bounce. Double-wefted for minimal shedding and effortless wash-and-go glamour.
+                        </p>
+                        <div class="hair-footer">
+                            <div class="hair-price">$240 <span>/ bundle</span></div>
+                            <a href="#contact" class="btn btn-outline btn-card" onclick="selectInquiry('Burmese Curly Luxury Bundles')">Inquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+
+
+                <!-- Card 2: Bone Straight Raw Vietnamese Wig -->
+                <article class="hair-card">
+                    <div class="hair-img-wrapper">
+                        <span class="hair-tag">Ultra Sleek</span>
+                        <img 
+                            src="E.JPG" 
+                            alt="Bone Straight Raw Vietnamese Wig"
+                            onerror="this.src='https://placehold.co/600x750/161616/d4af37?text=Bone+Straight+Wig'"
+                        >
+                    </div>
+                    <div class="hair-body">
+                        <div class="hair-meta">
+                            <span>Single-Donor Vietnamese</span>
+                            <span>18" – 34" • 13x6 HD</span>
+                        </div>
+                        <h3 class="hair-title">Bone Straight Raw Vietnamese Wig</h3>
+                        <p class="hair-desc">
+                            Glass-like silky sheen with heavy, luxurious density. Pre-plucked hairline with ultra-thin Swiss HD lace that melts seamlessly into every skin tone.
+                        </p>
+                        <div class="hair-footer">
+                            <div class="hair-price">$580 <span>/ unit</span></div>
+                            <a href="#contact" class="btn btn-outline btn-card" onclick="selectInquiry('Bone Straight Raw Vietnamese Wig')">Inquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3: Silky Body Wave Lace Frontal -->
+                <article class="hair-card">
+                    <div class="hair-img-wrapper">
+                        <span class="hair-tag">Timeless Classic</span>
+                        <img 
+                            src="H.jpg" 
+                            alt="Silky Body Wave Lace Frontal"
+                            onerror="this.src='https://placehold.co/600x750/161616/d4af37?text=Silky+Body+Wave'"
+                        >
+                    </div>
+                    <div class="hair-body">
+                        <div class="hair-meta">
+                            <span>Virgin Mink</span>
+                            <span>16" – 32" • 13x4 HD</span>
+                        </div>
+                        <h3 class="hair-title">Silky Body Wave Lace Frontal</h3>
+                        <p class="hair-desc">
+                            Soft S-pattern waves that hold Hollywood curls effortlessly or flat-iron pin straight. Bleached knots and customized baby hairs included.
+                        </p>
+                        <div class="hair-footer">
+                            <div class="hair-price">$460 <span>/ set</span></div>
+                            <a href="#contact" class="btn btn-outline btn-card" onclick="selectInquiry('Silky Body Wave Lace Frontal')">Inquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4: Honey Blonde Ombré HD Lace Wig -->
+                <article class="hair-card">
+                    <div class="hair-img-wrapper">
+                        <span class="hair-tag">Master Colored</span>
+                        <img 
+                            src="G.jpg" 
+                            alt="Honey Blonde Ombre HD Lace Wig"
+                            onerror="this.src='https://placehold.co/600x750/161616/d4af37?text=Honey+Blonde+HD'"
+                        >
+                    </div>
+                    <div class="hair-body">
+                        <div class="hair-meta">
+                            <span>613 &amp; #27 Custom Tone</span>
+                            <span>18" – 28" • 200% Density</span>
+                        </div>
+                        <h3 class="hair-title">Honey Blonde Ombr&eacute; HD Lace Wig</h3>
+                        <p class="hair-desc">
+                            Hand-painted warm honey blonde highlights melted over natural dark roots. Deeply conditioned for luminous shine and zero dryness.
+                        </p>
+                        <div class="hair-footer">
+                            <div class="hair-price">$640 <span>/ unit</span></div>
+                            <a href="#contact" class="btn btn-outline btn-card" onclick="selectInquiry('Honey Blonde Ombré HD Lace Wig')">Inquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5: Deep Wave Peruvian Virgin Bundles -->
+                <article class="hair-card">
+                    <div class="hair-img-wrapper">
+                        <span class="hair-tag">Resort Ready</span>
+                        <img 
+                            src="F.jpg" 
+                            alt="Deep Wave Peruvian Virgin Bundles"
+                            onerror="this.src='https://placehold.co/600x750/161616/d4af37?text=Deep+Wave+Bundles'"
+                        >
+                    </div>
+                    <div class="hair-body">
+                        <div class="hair-meta">
+                            <span>100% Peruvian Virgin</span>
+                            <span>14" – 30"</span>
+                        </div>
+                        <h3 class="hair-title">Deep Wave Peruvian Virgin Bundles</h3>
+                        <p class="hair-desc">
+                            Lush, cascading ripple waves engineered for maximum volume and wet-and-wavy versatility without tangling or matting.
+                        </p>
+                        <div class="hair-footer">
+                            <div class="hair-price">$225 <span>/ bundle</span></div>
+                            <a href="#contact" class="btn btn-outline btn-card" onclick="selectInquiry('Deep Wave Peruvian Virgin Bundles')">Inquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6: Kinky Straight Natural Blowout Unit -->
+                <article class="hair-card">
+                    <div class="hair-img-wrapper">
+                        <span class="hair-tag">Natural Texture</span>
+                        <img 
+                            src="u.avif" 
+                            alt="Kinky Straight Natural Blowout Unit"
+                            onerror="this.src='https://placehold.co/600x750/161616/d4af37?text=Kinky+Straight+Unit'"
+                        >
+                    </div>
+                    <div class="hair-body">
+                        <div class="hair-meta">
+                            <span>Yaki Silk Press Texture</span>
+                            <span>14" – 26" • 5x5 Closure</span>
+                        </div>
+                        <h3 class="hair-title">Kinky Straight Natural Blowout Unit</h3>
+                        <p class="hair-desc">
+                            Mimics freshly silk-pressed natural hair with realistic root thickness and featherlight movement. Glueless wear-and-go comfort.
+                        </p>
+                        <div class="hair-footer">
+                            <div class="hair-price">$495 <span>/ unit</span></div>
+                            <a href="#contact" class="btn btn-outline btn-card" onclick="selectInquiry('Kinky Straight Natural Blowout Unit')">Inquire Now</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         4. ABOUT US SECTION
+         ====================================================================== -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <img 
+                        src="B.jpg" 
+                        alt="Lamb of God Luxury Salon Interior and Styling"
+                        onerror="this.src='https://placehold.co/700x800/0b0b0b/d4af37?text=Lamb+of+God+Salon'"
+                    >
+                    <div class="about-caption">
+                        <strong>Excellence &amp; Grace</strong>
+                        <span>VIP Private Styling Suites</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-eyebrow">Our Heritage &amp; Philosophy</span>
+                    <h2>Where Divine Grace Meets Bespoke Hair Artistry</h2>
+                    <div class="gold-divider" style="margin: 0 0 24px 0;"></div>
+                    <p>
+                        Founded on the principles of integrity, excellence, and reverence for timeless beauty, <strong>Lamb of God Luxury Hairs &amp; Salon</strong> is a premier sanctuary for discerning women who refuse to compromise on quality.
+                    </p>
+                    <p>
+                        We source 100% unprocessed, ethically harvested single-donor human hair—preserving intact cuticles so every strand remains soft, luminous, and resilient for years. Inside our tranquil salon suite, our master wig architects and stylists provide bespoke coloring, invisible HD lace customization, and restorative crown care.
+                    </p>
+
+                    <div class="highlights-grid">
+                        <div class="highlight-box">
+                            <div class="highlight-icon">&#10022;</div>
+                            <h4>100% Raw Virgin Hair</h4>
+                            <p>Unprocessed single-donor bundles free of synthetic fibers or harsh chemical coatings.</p>
+                        </div>
+                        <div class="highlight-box">
+                            <div class="highlight-icon">&#10022;</div>
+                            <h4>HD Invisible Lace</h4>
+                            <p>Ultra-thin Swiss film lace customized with bleached knots for an undetectable scalp illusion.</p>
+                        </div>
+                        <div class="highlight-box">
+                            <div class="highlight-icon">&#10022;</div>
+                            <h4>Master Stylists</h4>
+                            <p>Decades of combined expertise in luxury wig construction, silk presses, and bridal hair.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         5. SALON SERVICES MENU
+         ====================================================================== -->
+    <section id="services" class="services-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Bespoke Salon Menu</span>
+                <h2 class="section-title">Royal Hair &amp; Crown Services</h2>
+                <div class="gold-divider"></div>
+                <p class="section-subtitle">
+                    Indulge in personalized one-on-one consultations and meticulous styling crafted to protect your natural hair while elevating your signature look.
+                </p>
+            </div>
+
+            <div class="services-container">
+                <!-- Service 1 -->
+                <div class="service-item">
+                    <div class="service-info">
+                        <h3>Custom Wig Installation</h3>
+                        <p>
+                            Includes flat braid-down foundation, nourishing scalp therapy, knot bleaching, precision hairline customization, seamless HD lace melt, and signature styling.
+                        </p>
+                    </div>
+                    <div class="service-price-box">
+                        <span class="service-price">$185+</span>
+                        <span class="service-duration">2.5 Hours</span>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-item">
+                    <div class="service-info">
+                        <h3>Silk Press &amp; Luxury Hydration</h3>
+                        <p>
+                            Detoxifying botanical cleanse, steam amino-acid deep conditioning mask, precision trim, and weightless ceramic silk press for mirror-like movement.
+                        </p>
+                    </div>
+                    <div class="service-price-box">
+                        <span class="service-price">$120+</span>
+                        <span class="service-duration">2 Hours</span>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-item">
+                    <div class="service-info">
+                        <h3>Bridal &amp; Editorial Styling</h3>
+                        <p>
+                            Tailored red-carpet updos, sculpted Hollywood waves, or bespoke bridal wig installations with trial consultation and luxury veil/tiara placement.
+                        </p>
+                    </div>
+                    <div class="service-price-box">
+                        <span class="service-price">$320+</span>
+                        <span class="service-duration">3.5 Hours</span>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-item">
+                    <div class="service-info">
+                        <h3>Coloring &amp; Balayage</h3>
+                        <p>
+                            Custom dimensional highlights, rich espresso lowlights, or seamless honey-blonde balayage paired with bond-building Olaplex restorative treatments.
+                        </p>
+                    </div>
+                    <div class="service-price-box">
+                        <span class="service-price">$240+</span>
+                        <span class="service-duration">3 Hours</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         6. CONTACT US & APPOINTMENT SECTION
+         ====================================================================== -->
+    <section id="contact" class= "contact-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Private Concierge</span>
+                <h2 class="section-title">Contact Us &amp; Book Appointment</h2>
+                <div class="gold-divider"></div>
+                <p class="section-subtitle">
+                    Reserve your private chair at Lamb of God Luxury Salon or inquire about custom wig orders and international hair shipping.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Left Column: Salon Contact Details -->
+                <div class="contact-info-card">
+                    <div>
+                        <h3>Visit Our Sanctuary</h3>
+                        <p>
+                            Step into an atmosphere of calm sophistication. Walk-ins are welcomed based on availability; private VIP appointments are recommended.
+                        </p>
+
+                        <ul class="info-list">
+                            <li class="info-item">
+                                <div class="info-badge">&#9906;</div>
+                                <div class="info-text">
+                                    <strong>Salon Flagship Address</strong>
+                                    <span>24 Shop NO 16b Onitsha, shopping mall / GRA Luxury District</span>
+                                </div>
+                            </li>
+                            <li class="info-item">
+                                <div class="info-badge">&#9742;</div>
+                                <div class="info-text">
+                                    <strong>Phone &amp; VIP WhatsApp</strong>
+                                    <span>+234 (0) 8167055046 LAMB OF GOD • +1 (310) 555-0194</span>
+                                </div>
+                            </li>
+                            <li class="info-item">
+                                <div class="info-badge">&#9993;</div>
+                                <div class="info-text">
+                                    <strong>Concierge Email</strong>
+                                    <span>concierge@lambofgodluxuryhairs.com</span>
+                                </div>
+                            </li>
+                            <li class="info-item">
+                                <div class="info-badge">&#9201;</div>
+                                <div class="info-text">
+                                    <strong>Opening Hours</strong>
+                                    <span>Tue – Sat: 9:00 AM – 7:00 PM<br>Sun: VIP Bridal By Appointment • Mon: Closed</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Booking & Inquiry Form -->
+                <div class="booking-card">
+                    <h3>Reserve Your Experience</h3>
+                    <p>Complete the form below and our concierge will confirm your booking or hair order promptly.</p>
+
+                    <form id="luxuryBookingForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="clientName">Full Name *</label>
+                                <input type="text" id="clientName" class="form-control" placeholder="e.g., Grace Adeyemi" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="clientContact">Email or WhatsApp Phone *</label>
+                                <input type="text" id="clientContact" class="form-control" placeholder="e.g., grace@email.com or +234..." required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="serviceSelect">Service or Hair Inquiry *</label>
+                                <select id="serviceSelect" class="form-control" required>
+                                    <option value="" disabled selected>Select an option...</option>
+                                    <optgroup label="Salon Services">
+                                        <option value="Custom Wig Installation">Custom Wig Installation ($185+)</option>
+                                        <option value="Silk Press & Luxury Hydration">Silk Press &amp; Luxury Hydration ($120+)</option>
+                                        <option value="Bridal & Editorial Styling">Bridal &amp; Editorial Styling ($320+)</option>
+                                        <option value="Coloring & Balayage">Coloring &amp; Balayage ($240+)</option>
+                                    </optgroup>
+                                    <optgroup label="Luxury Hair Collection">
+                                        <option value="Burmese Curly Luxury Bundles">Burmese Curly Luxury Bundles ($240)</option>
+                                        <option value="Bone Straight Raw Vietnamese Wig">Bone Straight Raw Vietnamese Wig ($580)</option>
+                                        <option value="Silky Body Wave Lace Frontal">Silky Body Wave Lace Frontal ($460)</option>
+                                        <option value="Honey Blonde Ombré HD Lace Wig">Honey Blonde Ombr&eacute; HD Lace Wig ($640)</option>
+                                        <option value="Deep Wave Peruvian Virgin Bundles">Deep Wave Peruvian Virgin Bundles ($225)</option>
+                                        <option value="Kinky Straight Natural Blowout Unit">Kinky Straight Natural Blowout Unit ($495)</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Date</label>
+                                <input type="date" id="preferredDate" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="clientMessage">Special Requests / Hair Length &amp; Cap Size</label>
+                            <textarea id="clientMessage" class="form-control" placeholder="Tell us your desired hair length, cap size (S/M/L), or styling preferences..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold" style="width: 100%;">Confirm Luxury Inquiry</button>
+
+                        <!-- Clean JS Confirmation Feedback Box -->
+                        <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================================
+         7. LUXURY FOOTER
+         ====================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-crest" aria-hidden="true">LOG</div>
+            <div class="footer-brand">Lamb of God</div>
+            <div class="footer-tagline">Luxury Hairs &amp; Bespoke Salon</div>
+
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Hair Collection</a></li>
+                <li><a href="#services">Salon Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+
+            <div class="social-links">
+                <a href="#contact" class="social-pill">Instagram</a>
+                <a href="#contact" class="social-pill">TikTok</a>
+                <a href="#contact" class="social-pill">WhatsApp VIP</a>
+                <a href="#contact" class="social-pill">Pinterest</a>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 Lamb of God Luxury Hairs &amp; Salon. All Rights Reserved. Crowned in Grace &amp; Excellence.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================================================
+         8. INTERACTIVE JAVASCRIPT
+         ====================================================================== -->
+    <script>
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Pre-select hair item in the booking dropdown when "Inquire Now" is clicked
+        function selectInquiry(itemName) {
+            const serviceSelect = document.getElementById('serviceSelect');
+            if (serviceSelect) {
+                for (let i = 0; i < serviceSelect.options.length; i++) {
+                    if (serviceSelect.options[i].value === itemName) {
+                        serviceSelect.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+        }
+
+        // Interactive Booking & Inquiry Form Submission with Luxury Confirmation Feedback
+        const bookingForm = document.getElementById('luxuryBookingForm');
+        const formFeedback = document.getElementById('formFeedback');
+
+        bookingForm.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById('clientName').value.trim();
+            const contact = document.getElementById('clientContact').value.trim();
+            const selection = document.getElementById('serviceSelect').value;
+            const date = document.getElementById('preferredDate').value;
+
+            const dateText = date ? ` for <strong>${date}</strong>` : '';
+
+            formFeedback.innerHTML = `
+                <strong>Thank you, ${name}.</strong> Your royal inquiry regarding 
+                <strong>${selection}</strong>${dateText} has been received by our concierge. 
+                We will reach out to you shortly via <strong>${contact}</strong> to finalize your experience.
+            `;
+            formFeedback.style.display = 'block';
+            bookingForm.reset();
+        });
+    </script>
+</body>
+</html>
